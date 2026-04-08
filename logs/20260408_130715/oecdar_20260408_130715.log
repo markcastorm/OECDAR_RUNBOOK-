@@ -1,0 +1,118 @@
+2026-04-08 13:07:16 - root - INFO - ============================================================
+2026-04-08 13:07:16 - root - INFO - Logging initialized
+2026-04-08 13:07:16 - root - INFO - Log file      : D:\Projects\OECDAR_RUNBOOK\logs\20260408_130715\oecdar_20260408_130715.log
+2026-04-08 13:07:16 - root - INFO - Log level     : DEBUG
+2026-04-08 13:07:16 - root - INFO - Run timestamp : 20260408_130715
+2026-04-08 13:07:16 - root - INFO - ============================================================
+2026-04-08 13:07:16 - root - INFO - Starting OECDAR data extraction pipeline
+2026-04-08 13:07:16 - root - INFO - STEP 1: Starting download...
+2026-04-08 13:07:18 - scraper - INFO - Chrome version from registry: 146.0.7680.178 (major: 146)
+2026-04-08 13:07:24 - uc - DEBUG - created a temporary folder in which the user-data (profile) will be stored during this
+session, and added it to chrome startup arguments: --user-data-dir=C:\Users\MARKCA~1\AppData\Local\Temp\tmp8xvydgmo
+2026-04-08 13:07:24 - uc - DEBUG - checking if C:\Users\Mark Castro\AppData\Local\Google/Chrome/Application\chrome.exe exists and is executable
+2026-04-08 13:07:24 - uc - DEBUG - checking if C:\Program Files (x86)\Google/Chrome/Application\chrome.exe exists and is executable
+2026-04-08 13:07:24 - uc - DEBUG - checking if C:\Program Files\Google/Chrome/Application\chrome.exe exists and is executable
+2026-04-08 13:07:24 - uc - DEBUG - found! using C:\Program Files\Google/Chrome/Application\chrome.exe
+2026-04-08 13:07:24 - uc - DEBUG - did not find a bad exit_type flag 
+2026-04-08 13:07:27 - scraper - INFO - Chrome driver initialized
+2026-04-08 13:07:27 - scraper - INFO - Download directory: D:\Projects\OECDAR_RUNBOOK\downloads\20260408_130715
+2026-04-08 13:07:27 - scraper - INFO - Navigating to: https://data-explorer.oecd.org/vis?tm=Effective%20labour%20market%20exit%20age&pg=0&snb=2&vw=tb&df%5bds%5d=dsDisseminateFinalDMZ&df%5bid%5d=DSD_PAG%40DF_PAG&df%5bag%5d=OECD.ELS.SPD&df%5bvs%5d=1.0&dq=RUS%2BTUR%2BUSA%2BSWE%2BPRT%2BPOL%2BNZL%2BNOR%2BNLD%2BMEX%2BKOR%2BJPN%2BITA%2BIRL%2BHUN%2BGRC%2BGBR%2BFRA%2BFIN%2BESP%2BDEU%2BCHN%2BCZE%2BCHE%2BCAN%2BCHL%2BBRA%2BBEL%2BAUS.A.ELMEA..M..&pd=1970%2C2024&to%5bTIME_PERIOD%5d=true
+2026-04-08 13:07:30 - scraper - INFO - Page load delay: 6s
+2026-04-08 13:07:36 - scraper - INFO - Clicking Overview tab to reveal release date...
+2026-04-08 13:07:47 - scraper - INFO - Overview tab clicked
+2026-04-08 13:07:48 - scraper - INFO - Looking for 'Last updated' date on page...
+2026-04-08 13:07:48 - scraper - INFO - 'Last updated' date found (method 2): December 16, 2025 at 5:14:54 PM
+2026-04-08 13:07:48 - scraper - INFO - No release date cache found
+2026-04-08 13:07:48 - scraper - INFO - First run — no cached date. Will download.
+2026-04-08 13:07:48 - scraper - INFO - Switching to Table view...
+2026-04-08 13:07:54 - scraper - INFO - Switched to Table view
+2026-04-08 13:07:55 - scraper - INFO - Expanding Time period to full available range...
+2026-04-08 13:07:57 - scraper - INFO - Time period tab clicked
+2026-04-08 13:07:59 - scraper - INFO -   Current period: 1970 – 2024
+2026-04-08 13:07:59 - scraper - INFO -   Start year — current value: '1970'
+2026-04-08 13:08:03 - scraper - INFO -   Start year — enabled range: 1970 – 2024 (55 years)
+2026-04-08 13:08:03 - scraper - INFO -   Start year already 1970 — no change needed
+2026-04-08 13:08:04 - scraper - INFO -   End year already 2024 — no change needed
+2026-04-08 13:08:04 - scraper - INFO -   No changes needed — closing filter panel
+2026-04-08 13:08:10 - scraper - INFO - Clicking Download button...
+2026-04-08 13:08:12 - scraper - INFO - Download button clicked
+2026-04-08 13:08:14 - scraper - INFO - Clicking 'Table in Excel' option...
+2026-04-08 13:08:16 - scraper - INFO - Clicked 'Table in Excel' (data-testid)
+2026-04-08 13:08:16 - scraper - INFO - Watching download directory: D:\Projects\OECDAR_RUNBOOK\downloads\20260408_130715
+2026-04-08 13:08:16 - scraper - INFO - Download started (partial) — monitoring...
+2026-04-08 13:08:17 - scraper - INFO - Download complete: OECD.ELS.SPD,DSD_PAG@DF_PAG,1.0,filtered,2026-04-08 13-08-16.xlsx (44,055 bytes)
+2026-04-08 13:08:17 - uc - DEBUG - webdriver process ended
+2026-04-08 13:08:17 - uc - DEBUG - gracefully closed browser
+2026-04-08 13:08:17 - uc - DEBUG - When removing the temp profile, a PermissionError occured: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tmp8xvydgmo\\CrashpadMetrics-active.pma'
+retrying...
+2026-04-08 13:08:18 - uc - DEBUG - When removing the temp profile, a PermissionError occured: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tmp8xvydgmo\\CrashpadMetrics-active.pma'
+retrying...
+2026-04-08 13:08:18 - uc - DEBUG - When removing the temp profile, a PermissionError occured: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tmp8xvydgmo\\CrashpadMetrics-active.pma'
+retrying...
+2026-04-08 13:08:18 - uc - DEBUG - When removing the temp profile, a PermissionError occured: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tmp8xvydgmo\\CrashpadMetrics-active.pma'
+retrying...
+2026-04-08 13:08:18 - uc - DEBUG - When removing the temp profile, a PermissionError occured: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tmp8xvydgmo\\CrashpadMetrics-active.pma'
+retrying...
+2026-04-08 13:08:18 - scraper - INFO - Browser closed after download
+2026-04-08 13:08:18 - scraper - INFO - Release date saved to cache: December 16, 2025 at 5:14:54 PM
+2026-04-08 13:08:18 - root - INFO - Download complete: D:\Projects\OECDAR_RUNBOOK\downloads\20260408_130715\OECD.ELS.SPD,DSD_PAG@DF_PAG,1.0,filtered,2026-04-08 13-08-16.xlsx
+2026-04-08 13:08:18 - root - INFO - Release date: December 16, 2025 at 5:14:54 PM
+2026-04-08 13:08:18 - root - INFO - STEP 2: Starting parse...
+2026-04-08 13:08:18 - parser - INFO - Parsing OECD Excel: D:\Projects\OECDAR_RUNBOOK\downloads\20260408_130715\OECD.ELS.SPD,DSD_PAG@DF_PAG,1.0,filtered,2026-04-08 13-08-16.xlsx
+2026-04-08 13:08:18 - parser - INFO - Sheets found: ['Table', 'Overview']
+2026-04-08 13:08:18 - parser - INFO - Found table sheet: 'Table' → xl/worksheets/sheet1.xml
+2026-04-08 13:08:18 - parser - INFO - Sheet 'Table': 35 rows
+2026-04-08 13:08:18 - parser - INFO - 'Time period' row found at row 5
+2026-04-08 13:08:18 - parser - INFO - Years found: 1970 – 2024 (55 years)
+2026-04-08 13:08:18 - parser - INFO - 'Reference area' row at row 6
+2026-04-08 13:08:18 - parser - INFO - Countries extracted: 29
+2026-04-08 13:08:18 - parser - DEBUG -   AUS (Australia): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   BEL (Belgium): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   BRA (Brazil): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   CAN (Canada): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   CHE (Switzerland): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   CHL (Chile): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   CHN (China (People’s Republic of)): 35 values
+2026-04-08 13:08:18 - parser - DEBUG -   CZE (Czechia): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   DEU (Germany): 30 values
+2026-04-08 13:08:18 - parser - DEBUG -   ESP (Spain): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   FIN (Finland): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   FRA (France): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   GBR (United Kingdom): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   GRC (Greece): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   HUN (Hungary): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   IRL (Ireland): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   ITA (Italy): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   JPN (Japan): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   KOR (Korea): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   MEX (Mexico): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   NLD (Netherlands): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   NOR (Norway): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   NZL (New Zealand): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   POL (Poland): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   PRT (Portugal): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   RUS (Russia): 27 values
+2026-04-08 13:08:18 - parser - DEBUG -   SWE (Sweden): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   TUR (Türkiye): 55 values
+2026-04-08 13:08:18 - parser - DEBUG -   USA (United States): 55 values
+2026-04-08 13:08:18 - parser - INFO - Total output columns: 29
+2026-04-08 13:08:18 - parser - INFO - Pivot complete: 55 year rows × 29 columns
+2026-04-08 13:08:18 - root - INFO - Parse complete: 29 columns, 55 year rows
+2026-04-08 13:08:18 - root - INFO - STEP 3: Generating output files...
+2026-04-08 13:08:18 - file_generator - INFO - Creating data .xlsx file...
+2026-04-08 13:08:18 - file_generator - INFO - Data file saved: D:\Projects\OECDAR_RUNBOOK\output\20260408_130715\OECDAR_DATA_20260408_130715.xlsx (55 rows × 29 cols)
+2026-04-08 13:08:18 - file_generator - INFO - Creating metadata .xlsx file...
+2026-04-08 13:08:18 - file_generator - INFO - Metadata file saved: D:\Projects\OECDAR_RUNBOOK\output\20260408_130715\OECDAR_META_20260408_130715.xlsx (29 rows)
+2026-04-08 13:08:18 - file_generator - INFO - Creating zip archive...
+2026-04-08 13:08:18 - file_generator - INFO -   Added to zip: OECDAR_DATA_20260408_130715.xlsx
+2026-04-08 13:08:19 - file_generator - INFO -   Added to zip: OECDAR_META_20260408_130715.xlsx
+2026-04-08 13:08:19 - file_generator - INFO - Zip archive saved: D:\Projects\OECDAR_RUNBOOK\output\20260408_130715\OECDAR_20260408_130715.zip (19,250 bytes)
+2026-04-08 13:08:19 - file_generator - INFO - Copying files to 'latest' folder...
+2026-04-08 13:08:19 - file_generator - INFO -   Copied data: D:\Projects\OECDAR_RUNBOOK\output\latest\OECDAR_DATA_latest.xlsx
+2026-04-08 13:08:19 - file_generator - INFO -   Copied meta: D:\Projects\OECDAR_RUNBOOK\output\latest\OECDAR_META_latest.xlsx
+2026-04-08 13:08:19 - file_generator - INFO -   Copied zip: D:\Projects\OECDAR_RUNBOOK\output\latest\OECDAR_latest.zip
+2026-04-08 13:08:19 - root - INFO - Output file generation complete
+2026-04-08 13:08:19 - root - INFO - Pipeline completed successfully in 0:01:02.468729
+2026-04-08 13:08:19 - uc - INFO - ensuring close
+2026-04-08 13:08:19 - uc - DEBUG - webdriver process ended
+2026-04-08 13:08:19 - uc - DEBUG - successfully removed C:\Users\MARKCA~1\AppData\Local\Temp\tmp8xvydgmo
